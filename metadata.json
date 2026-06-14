@@ -1,0 +1,6 @@
+{
+  "name": "AI Story Buddy",
+  "description": "An interactive AI storytelling and quiz companion for kids, featuring customizable stories, a quiz game, and cute character animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

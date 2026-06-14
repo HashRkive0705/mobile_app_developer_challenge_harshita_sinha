@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Quicksand", sans-serif;
+}
+
+/* Children-focused tactile animations and styles */
+@layer utilities {
+  .bento-shadow {
+    box-shadow: 0 8px 30px rgba(163, 150, 131, 0.12);
+  }
+  
+  .tactile-button-green {
+    box-shadow: 0 4px 0 #005047;
+  }
+  .tactile-button-green:active {
+    box-shadow: 0 0px 0 #005047;
+    transform: translateY(4px);
+  }
+
+  .tactile-button-primary {
+    box-shadow: 0 4px 0 #004c6e;
+  }
+  .tactile-button-primary:active {
+    box-shadow: 0 0px 0 #004c6e;
+    transform: translateY(4px);
+  }
+  
+  .floating {
+    animation: float-anim 6s ease-in-out infinite;
+  }
+  
+  .celebrate {
+    animation: bounce-anim 1.2s ease-in-out infinite alternate;
+  }
+  
+  .shimmer-active {
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+    background-size: 200% 100%;
+    animation: shimmer-anim 1.5s infinite;
+  }
+}
+
+@keyframes float-anim {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes bounce-anim {
+  from { transform: translateY(0) scale(1); }
+  to { transform: translateY(-16px) scale(1.02); }
+}
+
+@keyframes shimmer-anim {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Custom hide scrollbars for cleaner layouts */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
